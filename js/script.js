@@ -5,11 +5,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // Contact banner implementation
     const bannerContainer = document.getElementById("contact-banner"); // find all mentions of the div for the contact banner
     if (bannerContainer) { // Replace div with banner
+        bannerContainer.classList.add("mt-auto");
         const mailSubject = encodeURIComponent("Aanvraag Bijles");
 
         bannerContainer.innerHTML = `
-            <section id="contact" class="py-5 bg-dark text-white text-center">
-                <div class="container">
+            <section id="contact" class="py-5 bg-dark text-white">
+                <div class="container text-center">
                     <h2 class="fw-bold mb-3">Geinterresseerd?</h2>
                     <p class="text-secondary col-lg-6 mx-auto mb-4">Stuur gerust een mail of appje voor vragen of het inplannen van een eerste bijles.</p>
                     <div class="d-flex justify-content-center gap-3 flex-wrap">
