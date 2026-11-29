@@ -1,0 +1,31 @@
+:root {
+  --brand-primary: #0d6efd; /* Primary colour */
+  --brand-dark: #212529; /* Dark colour */
+  --surface-muted: #f8f9fa; /* muted colour */
+  --radius-card: 1rem;
+}
+
+/* Ensure fixed heights for different page sizes */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* container at least this tall (your browser size) */
+}
+
+#contact-banner {
+  margin-top: auto; /* push the content banner to bottom */
+}
+
+.grades-table {
+  width: 100%;
+  text-align: left;
+}
+
+.testimonial-quote {
+  font-style: italic;

@@ -5,11 +5,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // Contact banner implementation
     const bannerContainer = document.getElementById("contact-banner"); // find all mentions of the div for the contact banner
     if (bannerContainer) { // Replace div with banner
+        bannerContainer.classList.add("mt-auto");
         const mailSubject = encodeURIComponent("Aanvraag Bijles");
 
         bannerContainer.innerHTML = `
-            <section id="contact" class="py-5 bg-dark text-white text-center">
-                <div class="container">
+            <section id="contact" class="py-5 bg-dark text-white">
+                <div class="container text-center">
                     <h2 class="fw-bold mb-3">Geinterresseerd?</h2>
                     <p class="text-secondary col-lg-6 mx-auto mb-4">Stuur gerust een mail of appje voor vragen of het inplannen van een eerste bijles.</p>
                     <div class="d-flex justify-content-center gap-3 flex-wrap">
@@ -91,23 +92,23 @@ document.addEventListener("DOMContentLoaded", () => {
         subjectContainer.innerHTML = `
             <div class="col-lg-8 text-center">
                 <div class="d-flex justify-content-center flex-wrap gap-2">
-                    <span class="badge bg-white text-dark border px-3 py-2 shadow-sm"><i class="bi bi-check-circle text-success me-1"></i>${siteData.subjects}</span>
-                    <span class="badge bg-white text-dark border px-3 py-2 shadow-sm"><i class="bi bi-check-circle text-success me-1"></i>${siteData.levels}</span>
+                    <span class="badge bg-body text-body border px-3 py-2 shadow-sm"><i class="bi bi-check-circle text-success me-1"></i>${siteData.subjects}</span>
+                    <span class="badge bg-body text-body border px-3 py-2 shadow-sm"><i class="bi bi-check-circle text-success me-1"></i>${siteData.levels}</span>
                 </div>
             </div>
         `
     }
 
-    // Grid Beschikbaarheid (3 weken x 7 dagen)
+    // Grid Beschikbaarheid (4 weken x 7 dagen)
     const gridContainer = document.getElementById("availability-grid-container");
     if (gridContainer && siteData.availabilityGrid) {
         gridContainer.innerHTML = siteData.availabilityGrid.map(week => `
-            <div class="card shadow-sm border rounded-4 bg-white p-4 mb-4">
+            <div class="card shadow-sm border rounded-4 bg-body p-4 mb-4">
                 <h5 class="fw-bold mb-3 text-secondary"><i class="bi bi-calendar-range text-primary me-2"></i>${week.weekLabel}</h5>
                 <div class="table-responsive">
                     <table class="table table-bordered text-center align-middle mb-0" style="table-layout: fixed;">
                         <thead>
-                            <tr class="table-light small text-muted">
+                            <tr class="table-body small text-muted">
                                 <th>Ma</th><th>Di</th><th>Wo</th><th>Do</th><th>Vr</th><th>Za</th><th>Zo</th>
                             </tr>
                         </thead>
@@ -115,7 +116,7 @@ document.addEventListener("DOMContentLoaded", () => {
                             <tr>
                                 ${week.days.map(day => `
                                     <td class="p-3 ${day.available ? 'bg-primary bg-opacity-10' : ''}">
-                                        <div class="fw-bold small text-dark mb-1">${day.date}</div>
+                                        <div class="fw-bold small text-body mb-1">${day.date}</div>
                                         <div class="${day.available ? 'text-primary fw-semibold' : 'text-muted small'}" style="font-size: 0.8rem;">${day.slot}</div>
                                     </td>
                                 `).join('')}
