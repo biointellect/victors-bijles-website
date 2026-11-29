@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // --- CONFIGURATION ---
     const DAYS_PER_WEEK = 7; // Set to 5 (Mon-Fri) or 7 (Mon-Sun)
-    const WEEKS_TO_SHOW = 4; // Current week + next 3 weeks
+    const WEEKS_TO_SHOW = 4; // Current week + next n-1 weeks
     // ---------------------
 
     // Inject self-contained styles with 4-space formatting
@@ -27,8 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 min-height: 110px;
             }
             .cal-day-past {
-                background-color: #f8f9fa;
-                opacity: 0.75;
+                opacity: 0.55;
             }
             .cal-day-today {
                 border-width: 2px !important;
@@ -86,17 +85,17 @@ document.addEventListener("DOMContentLoaded", () => {
             let headerClasses = "card-header py-1 px-2 d-flex justify-content-between align-items-center ";
 
             if (isPast) {
-                cardClasses += "cal-day-past border-secondary-subtle";
+                cardClasses += "cal-day-past bg-body-secondary border-secondary-subtle";
                 headerClasses += "bg-transparent text-muted";
             } else if (isAvailable) {
                 cardClasses += "border-success-subtle shadow-sm";
                 headerClasses += "bg-success-subtle text-success-emphasis";
             } else if (isFull) {
                 // Neutral border with muted background, text handled inside body
-                cardClasses += "border-light-subtle bg-white text-muted";
+                cardClasses += "border-subtle bg-body text-muted";
                 headerClasses += "bg-transparent text-muted";
             } else {
-                cardClasses += "border-light-subtle bg-light text-muted";
+                cardClasses += "border-subtle bg-body-secondary text-muted";
                 headerClasses += "bg-transparent";
             }
 
