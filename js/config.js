@@ -4,8 +4,8 @@ const siteData = {
     phoneNumber: "31634420848",
     mailAdress: "victor@lamain.nl",
     subjects: "Wiskunde A/B, Natuurkunde, Scheikunde & Economie",
-    subjectsText: "Wiskunde, Natuurkunde, Scheikunde en Economie",
-    levels: "Mavo, Havo en Vwo",
+    subjectsText: "wiskunde, natuurkunde, scheikunde en economie",
+    levels: "MAVO, HAVO en VWO",
     packages: [
         {
             title: "1-op-1 Bijles",
