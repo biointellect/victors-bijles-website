@@ -14,7 +14,7 @@ const siteData = {
             price: "€15",
             period: "/ uur",
             location: "Op school of bij jou thuis (in Bergen)",
-            description: "Volledige focus op jouw tempo en jouw specifieke struikblokken."
+            description: "Volledige focus op jouw tempo en jouw specifieke struikelblokken."
         },
         {
             title: "7-Rittenkaart",
