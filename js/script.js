@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
         bannerContainer.innerHTML = `
             <section id="contact" class="py-5 bg-dark text-white">
                 <div class="container text-center">
-                    <h2 class="fw-bold mb-3">Geinterresseerd?</h2>
+                    <h2 class="fw-bold mb-3">Geinteresseerd?</h2>
                     <p class="text-secondary col-lg-6 mx-auto mb-4">Stuur gerust een mail of appje voor vragen of het inplannen van een eerste bijles.</p>
                     <div class="d-flex justify-content-center gap-3 flex-wrap">
                         <a href="mailto:${siteData.mailAdress}?subject=${mailSubject}" class="btn btn-primary btn-lg" target="_blank">
