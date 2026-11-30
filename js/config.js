@@ -23,7 +23,7 @@ const siteData = {
             price: "€100",
             period: "/ 7 uur",
             location: "Op school of bij jou thuis (in Bergen)",
-            description: "Intensive examentraining om alle examenstof gestructureerd door te nemen."
+            description: "Intensieve examentraining om alle examenstof gestructureerd door te nemen."
         },
         {
             title: "Duo Bijles",
