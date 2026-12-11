@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // --- CONFIGURATION ---
     const DAYS_PER_WEEK = 7; // Set to 5 (Mon-Fri) or 7 (Mon-Sun)
-    const WEEKS_TO_SHOW = 4; // Current week + next n-1 weeks
+    const WEEKS_TO_SHOW = 5; // Current week + next n-1 weeks
     // ---------------------
 
     // Inject self-contained styles with 4-space formatting
